@@ -1,0 +1,128 @@
+<svg width="1920" height="1080" viewBox="0 0 1920 1080" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Dark gradient background -->
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f172a;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#1e293b;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0f172a;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Glow effects -->
+    <radialGradient id="glowPurple" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#8b5cf6;stop-opacity:0.3" />
+      <stop offset="100%" style="stop-color:#8b5cf6;stop-opacity:0" />
+    </radialGradient>
+    
+    <radialGradient id="glowBlue" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#3b82f6;stop-opacity:0.2" />
+      <stop offset="100%" style="stop-color:#3b82f6;stop-opacity:0" />
+    </radialGradient>
+    
+    <!-- Pattern for texture -->
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#334155" stroke-width="0.5" opacity="0.1"/>
+    </pattern>
+  </defs>
+  
+  <!-- Base background -->
+  <rect width="1920" height="1080" fill="url(#bgGradient)"/>
+  
+  <!-- Grid pattern -->
+  <rect width="1920" height="1080" fill="url(#grid)"/>
+  
+  <!-- Glow effects -->
+  <circle cx="300" cy="200" r="400" fill="url(#glowPurple)"/>
+  <circle cx="1600" cy="800" r="500" fill="url(#glowBlue)"/>
+  <circle cx="960" cy="540" r="300" fill="url(#glowPurple)"/>
+  
+  <!-- Basketball court lines (abstract) -->
+  <g opacity="0.08" stroke="#8b5cf6" stroke-width="3" fill="none">
+    <!-- Center circle -->
+    <circle cx="960" cy="540" r="120"/>
+    <circle cx="960" cy="540" r="60"/>
+    
+    <!-- Three-point arcs -->
+    <path d="M 600 200 Q 700 400 600 680" stroke-linecap="round"/>
+    <path d="M 1320 200 Q 1220 400 1320 680" stroke-linecap="round"/>
+    
+    <!-- Key areas -->
+    <rect x="200" y="390" width="150" height="300" rx="10"/>
+    <rect x="1570" y="390" width="150" height="300" rx="10"/>
+  </g>
+  
+  <!-- Football/Soccer field lines (abstract) -->
+  <g opacity="0.06" stroke="#3b82f6" stroke-width="2" fill="none">
+    <!-- Center line -->
+    <line x1="960" y1="100" x2="960" y2="980"/>
+    
+    <!-- Penalty areas -->
+    <rect x="100" y="300" width="200" height="480" rx="5"/>
+    <rect x="1620" y="300" width="200" height="480" rx="5"/>
+    
+    <!-- Goal areas -->
+    <rect x="100" y="420" width="80" height="240" rx="3"/>
+    <rect x="1740" y="420" width="80" height="240" rx="3"/>
+  </g>
+  
+  <!-- Floating geometric shapes (sport elements) -->
+  <g opacity="0.15">
+    <!-- Basketball -->
+    <circle cx="250" cy="850" r="40" fill="none" stroke="#f97316" stroke-width="3"/>
+    <path d="M 250 810 Q 280 850 250 890" stroke="#f97316" stroke-width="2" fill="none"/>
+    <path d="M 210 850 L 290 850" stroke="#f97316" stroke-width="2"/>
+    
+    <!-- Soccer ball pattern -->
+    <g transform="translate(1650, 250)">
+      <circle r="45" fill="none" stroke="#10b981" stroke-width="3"/>
+      <path d="M 0 -45 L 0 -20 L -19 -10 L -19 10 L 0 20 L 0 45" stroke="#10b981" stroke-width="2" fill="none"/>
+      <path d="M 0 -45 L 0 -20 L 19 -10 L 19 10 L 0 20 L 0 45" stroke="#10b981" stroke-width="2" fill="none"/>
+    </g>
+    
+    <!-- Trophy silhouette -->
+    <g transform="translate(1700, 950)" fill="#fbbf24" opacity="0.2">
+      <path d="M 30 0 L 40 20 L 35 40 L 25 40 L 20 20 Z"/>
+      <rect x="27" y="40" width="6" height="15"/>
+      <rect x="20" y="55" width="20" height="5" rx="2"/>
+      <path d="M 15 5 Q 10 10 15 15" stroke="#fbbf24" stroke-width="2" fill="none"/>
+      <path d="M 45 5 Q 50 10 45 15" stroke="#fbbf24" stroke-width="2" fill="none"/>
+    </g>
+  </g>
+  
+  <!-- Dynamic lines (speed/motion effect) -->
+  <g opacity="0.1" stroke="#8b5cf6" stroke-width="2" stroke-linecap="round">
+    <line x1="100" y1="150" x2="400" y2="150"/>
+    <line x1="150" y1="200" x2="500" y2="200"/>
+    <line x1="120" y1="250" x2="450" y2="250"/>
+    
+    <line x1="1520" y1="850" x2="1820" y2="850"/>
+    <line x1="1420" y1="900" x2="1770" y2="900"/>
+    <line x1="1480" y1="950" x2="1800" y2="950"/>
+  </g>
+  
+  <!-- Hexagon pattern (tech element) -->
+  <g opacity="0.05" stroke="#8b5cf6" stroke-width="1" fill="none">
+    <path d="M 100 500 L 130 485 L 160 500 L 160 530 L 130 545 L 100 530 Z"/>
+    <path d="M 160 500 L 190 485 L 220 500 L 220 530 L 190 545 L 160 530 Z"/>
+    <path d="M 130 545 L 160 530 L 190 545 L 190 575 L 160 590 L 130 575 Z"/>
+    
+    <path d="M 1700 100 L 1730 85 L 1760 100 L 1760 130 L 1730 145 L 1700 130 Z"/>
+    <path d="M 1760 100 L 1790 85 L 1820 100 L 1820 130 L 1790 145 L 1760 130 Z"/>
+    <path d="M 1730 145 L 1760 130 L 1790 145 L 1790 175 L 1760 190 L 1730 175 Z"/>
+  </g>
+  
+  <!-- Particles/dots (ambient effect) -->
+  <g fill="#8b5cf6" opacity="0.3">
+    <circle cx="450" cy="300" r="3"/>
+    <circle cx="520" cy="450" r="2"/>
+    <circle cx="380" cy="600" r="2.5"/>
+    <circle cx="1450" cy="350" r="3"/>
+    <circle cx="1520" cy="500" r="2"/>
+    <circle cx="1380" cy="650" r="2.5"/>
+    <circle cx="800" cy="200" r="2"/>
+    <circle cx="1100" cy="850" r="2.5"/>
+    <circle cx="650" cy="900" r="2"/>
+  </g>
+  
+  <!-- Gradient overlay for depth -->
+  <rect width="1920" height="1080" fill="url(#bgGradient)" opacity="0.3"/>
+</svg>

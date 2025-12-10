@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ArenaZone - Sports Background Preview</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+          Oxygen, Ubuntu, Cantarell, sans-serif;
+        color: white;
+        background-image: url("src/assets/images/sports-background.svg");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+        min-height: 100vh;
+      }
+
+      .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 2rem;
+      }
+
+      .hero {
+        text-align: center;
+        padding: 4rem 2rem;
+        position: relative;
+        z-index: 10;
+      }
+
+      .hero h1 {
+        font-size: 4rem;
+        font-weight: bold;
+        margin-bottom: 1rem;
+        background: linear-gradient(135deg, #8b5cf6, #3b82f6);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+      }
+
+      .hero p {
+        font-size: 1.5rem;
+        color: #cbd5e1;
+        margin-bottom: 2rem;
+      }
+
+      .glass-card {
+        background: rgba(30, 41, 59, 0.7);
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(139, 92, 246, 0.2);
+        border-radius: 1rem;
+        padding: 2rem;
+        margin-bottom: 2rem;
+        box-shadow: 0 8px 32px 0 rgba(139, 92, 246, 0.1);
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 1.5rem;
+        margin-top: 3rem;
+      }
+
+      .card {
+        background: rgba(30, 41, 59, 0.7);
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(139, 92, 246, 0.2);
+        border-radius: 1rem;
+        padding: 1.5rem;
+        text-align: center;
+        transition: transform 0.3s ease;
+        cursor: pointer;
+      }
+
+      .card:hover {
+        transform: translateY(-5px);
+        border-color: rgba(139, 92, 246, 0.5);
+      }
+
+      .card-icon {
+        font-size: 3rem;
+        margin-bottom: 1rem;
+      }
+
+      .card h3 {
+        font-size: 1.5rem;
+        margin-bottom: 0.5rem;
+        color: #8b5cf6;
+      }
+
+      .card p {
+        color: #cbd5e1;
+      }
+
+      .btn {
+        display: inline-block;
+        padding: 0.75rem 2rem;
+        background: linear-gradient(135deg, #8b5cf6, #3b82f6);
+        color: white;
+        text-decoration: none;
+        border-radius: 0.5rem;
+        font-weight: 600;
+        transition: transform 0.2s ease;
+        margin: 0.5rem;
+      }
+
+      .btn:hover {
+        transform: scale(1.05);
+      }
+
+      .features {
+        margin-top: 4rem;
+      }
+
+      .feature-list {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 2rem;
+        margin-top: 2rem;
+      }
+
+      .feature-item {
+        display: flex;
+        align-items: start;
+        gap: 1rem;
+      }
+
+      .feature-icon {
+        font-size: 2rem;
+        flex-shrink: 0;
+      }
+
+      .feature-content h4 {
+        font-size: 1.25rem;
+        margin-bottom: 0.5rem;
+        color: #8b5cf6;
+      }
+
+      .feature-content p {
+        color: #cbd5e1;
+        line-height: 1.6;
+      }
+
+      @keyframes float {
+        0%,
+        100% {
+          transform: translateY(0px);
+        }
+        50% {
+          transform: translateY(-20px);
+        }
+      }
+
+      .float {
+        animation: float 6s ease-in-out infinite;
+      }
+
+      @media (max-width: 768px) {
+        .hero h1 {
+          font-size: 2.5rem;
+        }
+
+        .hero p {
+          font-size: 1.25rem;
+        }
+
+        body {
+          background-attachment: scroll;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <!-- Hero Section -->
+      <div class="hero">
+        <h1>ArenaZone</h1>
+        <p>Your Ultimate Sport-Tech Platform</p>
+        <div>
+          <a href="#" class="btn">Explore Highlights</a>
+          <a href="#" class="btn">View Teams</a>
+        </div>
+      </div>
+
+      <!-- Main Content -->
+      <div class="glass-card">
+        <h2 style="font-size: 2rem; margin-bottom: 1rem; color: #8b5cf6">
+          🎨 Sports Background Preview
+        </h2>
+        <p style="color: #cbd5e1; line-height: 1.8">
+          This is a preview of the custom sports-themed background designed for
+          ArenaZone. The background features basketball and football/soccer
+          elements with a modern dark sport-tech aesthetic. Notice the subtle
+          court lines, field markings, and floating sport icons that create
+          depth and visual interest.
+        </p>
+      </div>
+
+      <!-- Feature Cards -->
+      <div class="grid">
+        <div class="card">
+          <div class="card-icon float">🏀</div>
+          <h3>NBA</h3>
+          <p>Follow your favorite basketball teams and players</p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon float" style="animation-delay: 1s">⚽</div>
+          <h3>Premier League</h3>
+          <p>Live scores and football highlights</p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon float" style="animation-delay: 2s">🎬</div>
+          <h3>Highlights</h3>
+          <p>Watch the best moments from every game</p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon float" style="animation-delay: 3s">📰</div>
+          <h3>News</h3>
+          <p>Stay updated with latest sports news</p>
+        </div>
+      </div>
+
+      <!-- Features Section -->
+      <div class="features">
+        <div class="glass-card">
+          <h2 style="font-size: 2rem; margin-bottom: 1rem; color: #8b5cf6">
+            ✨ Background Features
+          </h2>
+
+          <div class="feature-list">
+            <div class="feature-item">
+              <div class="feature-icon">🏀</div>
+              <div class="feature-content">
+                <h4>Basketball Elements</h4>
+                <p>
+                  Subtle court lines, center circle, three-point arcs, and key
+                  areas in purple tones
+                </p>
+              </div>
+            </div>
+
+            <div class="feature-item">
+              <div class="feature-icon">⚽</div>
+              <div class="feature-content">
+                <h4>Football Elements</h4>
+                <p>
+                  Field markings, penalty areas, and goal zones in blue tones
+                </p>
+              </div>
+            </div>
+
+            <div class="feature-item">
+              <div class="feature-icon">💎</div>
+              <div class="feature-content">
+                <h4>Glassmorphism</h4>
+                <p>
+                  Modern glass-like cards with backdrop blur for elegant content
+                  display
+                </p>
+              </div>
+            </div>
+
+            <div class="feature-item">
+              <div class="feature-icon">🎨</div>
+              <div class="feature-content">
+                <h4>Brand Colors</h4>
+                <p>
+                  Purple (#8b5cf6) and blue (#3b82f6) accents matching
+                  ArenaZone's identity
+                </p>
+              </div>
+            </div>
+
+            <div class="feature-item">
+              <div class="feature-icon">⚡</div>
+              <div class="feature-content">
+                <h4>Lightweight</h4>
+                <p>Only ~8KB SVG file for fast loading on all devices</p>
+              </div>
+            </div>
+
+            <div class="feature-item">
+              <div class="feature-icon">📱</div>
+              <div class="feature-content">
+                <h4>Responsive</h4>
+                <p>Optimized for desktop, tablet, and mobile devices</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Instructions -->
+      <div class="glass-card" style="margin-top: 2rem">
+        <h2 style="font-size: 2rem; margin-bottom: 1rem; color: #8b5cf6">
+          📖 How to Use
+        </h2>
+        <div style="color: #cbd5e1; line-height: 1.8">
+          <p style="margin-bottom: 1rem">
+            <strong
+              >The background is already applied to your Angular app!</strong
+            >
+            It's automatically loaded via the global styles in
+            <code
+              style="
+                background: rgba(139, 92, 246, 0.2);
+                padding: 0.25rem 0.5rem;
+                border-radius: 0.25rem;
+              "
+              >styles.scss</code
+            >.
+          </p>
+          <p style="margin-bottom: 1rem">To see it in action:</p>
+          <ol style="margin-left: 2rem; margin-bottom: 1rem">
+            <li style="margin-bottom: 0.5rem">
+              Run
+              <code
+                style="
+                  background: rgba(139, 92, 246, 0.2);
+                  padding: 0.25rem 0.5rem;
+                  border-radius: 0.25rem;
+                "
+                >npm start</code
+              >
+              in the frontend directory
+            </li>
+            <li style="margin-bottom: 0.5rem">
+              Open
+              <code
+                style="
+                  background: rgba(139, 92, 246, 0.2);
+                  padding: 0.25rem 0.5rem;
+                  border-radius: 0.25rem;
+                "
+                >http://localhost:4200</code
+              >
+            </li>
+            <li style="margin-bottom: 0.5rem">
+              Navigate through different pages to see the background
+            </li>
+          </ol>
+          <p>
+            For customization options and advanced usage, check out
+            <strong>SPORTS_BACKGROUND_GUIDE.md</strong>
+          </p>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

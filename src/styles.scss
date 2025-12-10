@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Import sports background styles */
+@import "./styles/backgrounds.css";
+
+body {
+  @apply bg-dark text-white font-sans;
+  margin: 0;
+  padding: 0;
+  /* Apply sports background to body */
+  background-image: url("/assets/images/sports-background.svg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.glass-card {
+  @apply bg-dark-card bg-opacity-40 backdrop-blur-lg border border-white border-opacity-10 rounded-xl;
+}
+
+.btn-primary {
+  @apply bg-primary hover:bg-primary-dark text-white font-semibold py-2 px-6 rounded-lg transition-all duration-200;
+}
+
+.btn-secondary {
+  @apply bg-secondary hover:bg-secondary-dark text-white font-semibold py-2 px-6 rounded-lg transition-all duration-200;
+}
